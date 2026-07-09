@@ -1,0 +1,16 @@
+{
+  "miniprogramRoot": "./dist",
+  "projectname": "todo-weapp",
+  "description": "微清单 Lite",
+  "appid": "wx8efec9576c10f892",
+  "setting": {
+    "urlCheck": true,
+    "es6": false,
+    "enhance": false,
+    "compileHotReLoad": false,
+    "postcss": false,
+    "minified": false,
+    "minifyWXML": true
+  },
+  "compileType": "miniprogram"
+}

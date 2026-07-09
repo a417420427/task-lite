@@ -1,0 +1,127 @@
+/* pages/share/index.scss */
+
+.share-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--bg);
+  padding: 0 32rpx;
+}
+
+.share-header {
+  padding: 40rpx 0 24rpx;
+}
+.share-title {
+  font-size: 48rpx;
+  font-weight: 700;
+  color: var(--text);
+}
+.share-subtitle {
+  font-size: 24rpx;
+  color: var(--text-secondary);
+  margin-top: 6rpx;
+  display: block;
+}
+
+.share-scroll {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.share-item {
+  background: var(--card);
+  border-radius: 16rpx;
+  padding: 24rpx;
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  margin-bottom: 10rpx;
+  box-shadow: 0 2rpx 12rpx rgba(108, 92, 231, 0.04);
+}
+.share-item.done {
+  opacity: 0.5;
+}
+.share-item.done .share-text {
+  text-decoration: line-through;
+  color: var(--text-secondary);
+}
+
+.share-checkbox {
+  width: 40rpx;
+  height: 40rpx;
+  min-width: 40rpx;
+  border-radius: 50%;
+  border: 3rpx solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20rpx;
+  color: #fff;
+}
+
+.share-text {
+  flex: 1;
+  font-size: 28rpx;
+}
+
+.share-add {
+  display: flex;
+  gap: 12rpx;
+  background: var(--card);
+  border-radius: 16rpx;
+  padding: 10rpx;
+  margin: 16rpx 0 30rpx;
+  box-shadow: 0 2rpx 12rpx rgba(108, 92, 231, 0.04);
+}
+.share-input {
+  flex: 1;
+  font-size: 28rpx;
+  height: 64rpx;
+  line-height: 64rpx;
+  padding-left: 16rpx;
+}
+.share-add-btn {
+  width: 64rpx;
+  height: 64rpx;
+  border-radius: 12rpx;
+  background: var(--primary);
+  color: #fff;
+  font-size: 36rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.share-loading {
+  text-align: center;
+  padding: 80rpx 0;
+  color: var(--text-secondary);
+}
+
+.share-empty {
+  text-align: center;
+  padding: 160rpx 40rpx;
+}
+.share-empty-icon {
+  font-size: 80rpx;
+  display: block;
+  margin-bottom: 24rpx;
+}
+.share-empty-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 12rpx;
+}
+.share-empty-desc {
+  font-size: 26rpx;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.share-empty-items {
+  text-align: center;
+  padding: 80rpx 0;
+  color: var(--text-secondary);
+  font-size: 26rpx;
+}
